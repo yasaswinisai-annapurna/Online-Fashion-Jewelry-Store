@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeSpark | Fashion Jewelry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">💎 LuxeSpark</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" id="cart-btn">🛍 Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Shine Every Moment ✨</h1>
+      <p>Luxury jewelry designed to make you feel elegant and confident.</p>
+      <a href="#products" class="btn">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products-section">
+    <h2>Our Exclusive Collection</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image.png" alt="Diamond Ring" />
+        <h3>Diamond Ring</h3>
+        <p class="price">$3,499</p>
+        <button class="btn add-to-cart" data-name="Diamond Ring" data-price="3499">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/image copy.png" alt="Gold Necklace" />
+        <h3>Gold Necklace</h3>
+        <p class="price">$5,999</p>
+        <button class="btn add-to-cart" data-name="Gold Necklace" data-price="5999">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/image copy 2.png" alt="Pearl Earrings" />
+        <h3>Pearl Earrings</h3>
+        <p class="price">$2,199</p>
+        <button class="btn add-to-cart" data-name="Pearl Earrings" data-price="2199">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/186b10bct-bng-49030_2.avif" alt="Crystal Bracelet" />
+        <h3>Crystal Bracelet</h3>
+        <p class="price">$1,899</p>
+        <button class="btn add-to-cart" data-name="Crystal Bracelet" data-price="1899">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Reach out for collaborations or custom designs.</p>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <span class="close-btn">&times;</span>
+      <h2>Your Cart 🛍</h2>
+      <ul id="cart-items"></ul>
+      <p id="cart-total">Total: $0</p>
+      <button id="checkout-btn" class="btn">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LuxeSpark. Crafted with 💛 and creativity by You.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
